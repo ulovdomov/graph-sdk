@@ -3,7 +3,7 @@
     "description": "Facebook SDK for PHP compatible with PHP8",
     "keywords": ["facebook", "sdk"],
     "type": "library",
-    "homepage": "https://github.com/nickdnk/php-graph-sdk",
+    "homepage": "https://github.com/ulovdomov/php-graph-sdk",
     "license": "proprietary",
     "authors": [
         {
